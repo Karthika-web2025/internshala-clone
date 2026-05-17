@@ -1,9 +1,9 @@
 import axios from "axios";
 import { useEffect, useMemo, useState } from "react";
 
-import Navbar from "../components/Navbar";
-import FilterSidebar from "../components/FilterSidebar";
-import InternshipCard from "../components/InternshipCard";
+import Navbar from "../Components/Navbar";
+import FilterSidebar from "../Components/FilterSideBar";
+import InternshipCard from "../Components/InternshipCard";
 
 const Home = () => {
 
